@@ -1,4 +1,4 @@
-# 📦 Installing and Running Apprise API on FreeBSD (Without Docker)
+# 📦 Installing and Running Apprise API on FreeBSD
 
 This guide walks you through installing [Apprise API](https://github.com/caronc/apprise-api) on **FreeBSD**, without Docker. It also configures the service to run persistently using FreeBSD’s native `rc.d` system.
 
