@@ -1,6 +1,10 @@
-# 📦 Installing and Running Apprise API on Ubuntu 24.04
+# 📦 Installing and Running Apprise API on RHEL 9.x
 
-This guide details how to install [Apprise API](https://github.com/caronc/apprise-api) on **Ubuntu 24.04 LTS**, run it as a systemd service, and use **NGINX** to serve static files and proxy requests to Gunicorn — required for a proper production deployment.
+This guide explains how to install [Apprise API](https://github.com/caronc/apprise-api) on **Red Hat Enterprise Linux 9 or Rocky Linux 9**, configure it to run as a `systemd` service with **Gunicorn**, and use **NGINX** to serve static files and proxy traffic — required for Django to operate in production mode.
+
+This tutorial can also be adapted to:
+- Rocky Linux 9.x
+- Oracle Linux 9.x
 
 ---
 
@@ -10,14 +14,7 @@ Install system packages:
 
 ```sh
 sudo apt update
-sudo apt install -y python3 python3-pip python3-venv git nginx
-```
-
-Verify installations:
-```sh
-python3.9 --version
-pip3.9 --version
-git --version
+sudo dnf install -y python3 python3-pip python3-virtualenv git nginx
 ```
 
 ## 📥 Step 1: Clone and Prepare Apprise API
