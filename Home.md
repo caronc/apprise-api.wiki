@@ -141,9 +141,9 @@ sudo service nginx start
 Visit https://127.0.0.1 and see if the Apprise API loads up okay.
 
 ## 🗂️ Log and Runtime Files
-- Apprise API log: /var/log/apprise.log
-- PID file: /var/run/apprise.pid
-- Static files: /usr/local/apprise-api/static/
+- Apprise API log: `/var/log/apprise.log`
+- PID file: `/var/run/apprise.pid`
+- Static files: `/usr/local/apprise-api/static/`
 
 Ensure the user (www by default) has permission to access/write these.
 
